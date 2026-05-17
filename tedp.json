@@ -1,0 +1,22 @@
+{
+    "version": "0.55.48",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/TedergaGO/homebrew-tap/releases/download/v0.55.48/tedp_0.55.48_windows_x86_64.zip",
+            "bin": [
+                "tedp.exe"
+            ],
+            "hash": "d9c58211b1866d486ffa0cf8747c4cc96e7e08c5cb81497a9cc2ff7a55bda119"
+        },
+        "arm64": {
+            "url": "https://github.com/TedergaGO/homebrew-tap/releases/download/v0.55.48/tedp_0.55.48_windows_arm64.zip",
+            "bin": [
+                "tedp.exe"
+            ],
+            "hash": "18685beb4640f19109f036628d34082b40997b7096cadbed3e0d0b4ee03da8e5"
+        }
+    },
+    "homepage": "https://tederga.org",
+    "license": "Apache-2.0",
+    "description": "Tedplatform CLI — deploy apps to managed Kubernetes"
+}
