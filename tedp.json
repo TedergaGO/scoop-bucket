@@ -1,19 +1,19 @@
 {
-    "version": "0.55.48",
+    "version": "0.55.49",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TedergaGO/homebrew-tap/releases/download/v0.55.48/tedp_0.55.48_windows_x86_64.zip",
+            "url": "https://github.com/TedergaGO/homebrew-tap/releases/download/v0.55.49/tedp_0.55.49_windows_x86_64.zip",
             "bin": [
                 "tedp.exe"
             ],
-            "hash": "d9c58211b1866d486ffa0cf8747c4cc96e7e08c5cb81497a9cc2ff7a55bda119"
+            "hash": "d074b5e1d6bbbe595deebb4553cba7be701921ecd6ad0b5751abe4e19b0439cb"
         },
         "arm64": {
-            "url": "https://github.com/TedergaGO/homebrew-tap/releases/download/v0.55.48/tedp_0.55.48_windows_arm64.zip",
+            "url": "https://github.com/TedergaGO/homebrew-tap/releases/download/v0.55.49/tedp_0.55.49_windows_arm64.zip",
             "bin": [
                 "tedp.exe"
             ],
-            "hash": "18685beb4640f19109f036628d34082b40997b7096cadbed3e0d0b4ee03da8e5"
+            "hash": "b1a49561800c6038e97d50b3460a88e066bb13f3c98adea6993c1e1237f47a61"
         }
     },
     "homepage": "https://tederga.org",
